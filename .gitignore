@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Kaggle data (too big for Git - download it yourself, see data/README.md)
+data/*.csv
+
+# MLflow local storage
+mlruns/
+mlartifacts/
+mlflow.db
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Test temporary files
+.pytest-tmp/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
