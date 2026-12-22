@@ -26,3 +26,5 @@ mlflow.db
 .env
 .env.*
 !.env.example
+# Local Docker MLflow database
+mlflow-docker.db
